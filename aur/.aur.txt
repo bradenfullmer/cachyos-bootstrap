@@ -1,0 +1,43 @@
+anki #keep
+gamemaker-beta-bin #keep
+gamemaker-steamruntime-sdk-bin #keep
+glew1.10 #keep
+jdk #keep
+kdotool #keep
+kinit #keep
+klassy #keep
+lib32-glew1.10 #keep
+lib32-gtk2 #keep
+lib32-libappindicator-gtk2 #keep
+lib32-libdbusmenu-gtk2 #keep
+lib32-libgcrypt15 #keep
+lib32-libidn11 #keep
+lib32-libindicator-gtk2 #keep
+lib32-libjpeg6-turbo #keep
+lib32-libpng12 #keep
+lib32-librtmp0 #keep
+lib32-libtiff4 #keep
+lib32-libudev0-shim #keep
+lib32-libvpx1.3 #keep
+lib32-openssl-1.0 #keep
+libdbusmenu-gtk2 #keep
+libgcrypt15 #keep
+libidn11 #keep
+libindicator-gtk2 #keep
+libjpeg6-turbo #keep
+librtmp0 #keep
+libtiff4 #keep
+libudev0-shim #keep
+libvpx1.3 #keep
+linuxdeploy-appimage #keep
+nomachine #keep
+open-webui #move to proxmox
+openssl-1.0 #keep
+plasma-framework5 #keep
+python-eyed3 #keep
+python312 #keep
+spacecadetpinball-git #keep
+steam-native-runtime #keep
+ttf-ms-win10-auto #keep
+obsolete-appimagetool-bin
+

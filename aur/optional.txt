@@ -1,0 +1,3 @@
+nomachine
+linuxdeploy-appimage
+python312

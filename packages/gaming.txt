@@ -1,0 +1,34 @@
+# Steam / Proton
+steam-native-runtime
+lib32-mesa
+lib32-opencl-mesa
+lib32-vulkan-radeon
+
+# Legacy 32-bit runtimes (Steam hell)
+lib32-gtk2
+lib32-libappindicator-gtk2
+lib32-libdbusmenu-gtk2
+lib32-libgcrypt15
+lib32-libidn11
+lib32-libindicator-gtk2
+lib32-libjpeg6-turbo
+lib32-libpng12
+lib32-librtmp0
+lib32-libtiff4
+lib32-libudev0-shim
+lib32-libvpx1.3
+lib32-openssl-1.0
+
+libdbusmenu-gtk2
+libgcrypt15
+libidn11
+libindicator-gtk2
+libjpeg6-turbo
+librtmp0
+libtiff4
+libudev0-shim
+libvpx1.3
+openssl-1.0
+
+# Game tools
+spacecadetpinball-git

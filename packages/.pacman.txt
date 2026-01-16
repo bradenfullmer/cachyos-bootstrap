@@ -1,0 +1,259 @@
+accountsservice #keep
+adobe-source-han-sans-cn-fonts #keep
+adobe-source-han-sans-jp-fonts #keep
+adobe-source-han-sans-kr-fonts #keep
+alacritty #keep
+alsa-firmware #keep
+alsa-plugins #keep
+alsa-utils #keep
+amd-ucode #keep
+android-tools #keep
+android-udev #keep
+anki #keep
+ark #keep
+audacity #keep
+awesome-terminal-fonts #keep
+base #keep
+base-devel #keep
+bash-completion #keep
+beets #keep
+bluedevil
+bluez
+bluez-hid2hci
+bluez-libs
+bluez-utils
+breeze-gtk
+btop #keep
+btrfs-assistant #keep
+btrfs-progs #keep
+cachyos-emerald-kde-theme-git #keep
+cachyos-fish-config #keep
+cachyos-gaming-applications #keep
+cachyos-gaming-meta #keep
+cachyos-hello #keep
+cachyos-hooks #keep
+cachyos-iridescent-kde #keep
+cachyos-kde-settings #keep
+cachyos-kernel-manager #keep
+cachyos-keyring #keep
+cachyos-micro-settings #keep
+cachyos-mirrorlist #keep
+cachyos-nord-kde-theme-git #keep
+cachyos-packageinstaller #keep
+cachyos-plymouth-theme #keep
+cachyos-rate-mirrors #keep
+cachyos-settings #keep
+cachyos-snapper-support #keep
+cachyos-themes-sddm #keep
+cachyos-v3-mirrorlist #keep
+cachyos-v4-mirrorlist #keep
+cachyos-wallpapers #keep
+cachyos-zsh-config #keep
+calibre #keep
+char-white #keep
+chromium #keep
+chwd #keep
+cryptsetup #keep
+device-mapper #keep
+dhclient #keep
+diffutils #keep
+discord #keep
+dmidecode
+dnsmasq #keep
+docker #keep
+dolphin #keep
+dosfstools #keep
+duf #keep
+e2fsprogs #keep
+efibootmgr #keep
+efitools #keep
+egl-wayland #keep
+ethtool
+evtest
+exfatprogs #keep
+fcitx5 #keep
+fcitx5-configtool #keep
+fcitx5-gtk #keep
+fcitx5-mozc #keep
+fcitx5-qt #keep
+ffmpegthumbnailer
+ffmpegthumbs
+firefox
+flatpak #keep
+frameworkintegration5 #keep
+fsarchiver #keep
+gamemaker-beta-bin #keep
+git #keep
+glances #keep
+gparted #keep
+gst-libav
+gst-plugin-pipewire
+gst-plugins-bad
+gst-plugins-ugly
+gwenview #keep
+hdparm
+htop #keep
+hwdetect
+hwinfo
+iptables-nft #keep
+iwd #keep
+jdk #keep
+jdk21-openjdk #keep
+kate #keep
+kcmutils5 #keep
+kde-gtk-config #keep
+kdeconnect #keep
+kdegraphics-thumbnailers #keep
+kdeplasma-addons #keep
+kdotool #keep
+kinfocenter #keep
+kinit #keep
+kiwix-desktop #keep
+klassy #keep
+krita #keep
+kscreen #keep
+kwallet-pam #keep
+kwalletmanager #keep
+less #keep
+lib32-mesa #keep
+lib32-opencl-mesa #keep
+lib32-vulkan-radeon #keep
+libdvdcss #keep
+libgsf #keep
+libopenraw #keep
+libplasma #keep
+libreoffice-fresh #keep
+libwnck3
+linux-cachyos #keep
+linux-cachyos-headers #keep
+linuxconsole
+logrotate #keep
+lsb-release #keep
+lvm2 #keep
+man-db #keep
+man-pages #keep
+mdadm #keep
+meld #keep
+memtest_vulkan #keep
+mesa-utils #keep
+mkinitcpio #keep
+mpv #keep
+mtools #keep
+mtpfs #keep
+nano #keep
+nano-syntax-highlighting #keep
+neovim #keep
+networkmanager #keep
+networkmanager-openvpn #keep
+nfs-utils #keep
+nomachine #keep
+noto-color-emoji-fontconfig
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+nss-mdns #keep
+ntfs-3g #keep
+obsidian #keep
+okteta #keep
+open-webui #move to proxmox
+opencl-mesa #keep
+opendesktop-fonts #keep
+openssh #keep
+pacman-contrib #keep
+pandoc-cli #keep
+paru #keep
+pavucontrol
+perl #keep
+phonon-qt6-vlc #keep
+pipewire-alsa #keep
+pipewire-pulse #keep
+plasma-browser-integration #keep
+plasma-desktop #keep
+plasma-firewall #keep
+plasma-framework5 #keep
+plasma-integration #keep
+plasma-nm #keep
+plasma-pa #keep
+plasma-systemmonitor #keep
+plasma-thunderbolt #keep
+plasma-workspace #keep
+plocate #keep
+plymouth #keep
+poppler-glib #keep
+power-profiles-daemon #keep
+powerdevil #keep
+proton-vpn-gtk-app #keep
+psensor #keep
+pv #keep
+python #keep
+python-defusedxml #keep
+python-eyed3 #keep
+python-packaging #keep
+python-pylast #keep
+python-websockets #keep
+qt5-tools #keep
+qt5-webchannel #keep
+qt5-websockets #keep
+qt6-wayland
+rebuild-detector
+reflector #keep
+ripgrep #keep
+rsync #keep
+rtkit #keep
+sddm #keep
+sddm-kcm #keep
+signal-desktop #keep
+smartmontools #keep
+snapper #keep
+sof-firmware #keep
+spacecadetpinball-git #keep
+spectacle #keep
+strawberry #keep
+sudo #keep
+swtpm #keep
+syncthing #keep
+systemd-boot-manager #keep
+texinfo #keep
+ttf-bitstream-vera #keep
+ttf-dejavu #keep
+ttf-liberation #keep
+ttf-meslo-nerd #keep
+ttf-opensans #keep
+ufw #keep
+unzip #keep
+upower #keep
+usb_modeswitch #keep
+usbutils
+vi #keep
+vim #keep
+vulkan-radeon #keep
+wget #keep
+which #keep
+wireless-regdb #keep
+wireplumber #keep
+wl-clipboard #keep
+wpa_supplicant #keep
+wtype #keep
+xdg-desktop-portal
+xdg-desktop-portal-kde
+xdg-user-dirs
+xf86-input-libinput #keep
+xf86-video-amdgpu #keep
+xfsprogs #keep
+xl2tpd
+xorg-server #keep
+xorg-xdpyinfo #keep
+xorg-xinit #keep
+xorg-xinput #keep
+xorg-xkill #keep
+xorg-xrandr #keep
+xsettingsd #keep
+yt-dlp #keep
+zen-browser-bin #keep
+zip #keep
+f2fs-tools
+jfsutils
+nilfs-utils
+micro
+modemmanager
+sg3_utils

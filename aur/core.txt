@@ -1,0 +1,2 @@
+paru
+ttf-ms-win10-auto

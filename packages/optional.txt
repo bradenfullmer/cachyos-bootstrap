@@ -1,0 +1,97 @@
+# Browsers
+firefox
+chromium
+zen-browser-bin
+
+# Terminal / UI
+alacritty
+awesome-terminal-fonts
+breeze-gtk
+opendesktop-fonts
+ttf-bitstream-vera
+ttf-meslo-nerd
+ttf-opensans
+char-white
+
+# Desktop utilities
+dolphin
+ark
+gwenview
+spectacle
+kate
+okteta
+meld
+kinfocenter
+kdeconnect
+kdegraphics-thumbnailers
+kdeplasma-addons
+kdotool
+kde-gtk-config
+wl-clipboard
+wtype
+xsettingsd
+
+# Media / creative
+audacity
+krita
+mpv
+strawberry
+beets
+libdvdcss
+libgsf
+libopenraw
+ffmpegthumbnailer
+ffmpegthumbs
+gst-libav
+gst-plugin-pipewire
+gst-plugins-bad
+gst-plugins-ugly
+phonon-qt6-vlc
+
+# Office / reading
+libreoffice-fresh
+calibre
+anki
+kiwix-desktop
+pandoc-cli
+obsidian
+
+# Dev / tooling
+git
+jdk
+jdk21-openjdk
+python
+python-defusedxml
+python-packaging
+python-eyed3
+python-pylast
+python-websockets
+qt5-tools
+qt5-webchannel
+qt5-websockets
+qt6-wayland
+reflector
+rebuild-detector
+
+# Containers / sync / misc
+docker
+syncthing
+nomachine
+signal-desktop
+discord
+proton-vpn-gtk-app
+smartmontools
+psensor
+usb_modeswitch
+usbutils
+yt-dlp
+
+# Flatpak
+flatpak
+
+# Optional filesystems & hardware helpers
+f2fs-tools
+jfsutils
+nilfs-utils
+modemmanager
+sg3_utils
