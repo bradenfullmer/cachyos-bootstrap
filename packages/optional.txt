@@ -4,7 +4,7 @@ chromium
 zen-browser-bin
 
 # Terminal / UI
-alacritty
+konsole
 awesome-terminal-fonts
 breeze-gtk
 opendesktop-fonts
